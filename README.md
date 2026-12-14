@@ -24,4 +24,4 @@ A tube and tape saturation plug-in that solves the circuit and magnetic hysteres
 
 A student app for Android and iOS that tracks class schedules, absences and grade averages. It includes an offline catalogue of 10,642 course records, and the interface is in Turkish.
 
-`Flutter` `Dart` · [Latest release](https://github.com/ozgurdenizakgun/e-kampus/releases/latest)
+`Flutter` `Dart` · [Download the Android build](https://github.com/ozgurdenizakgun/e-kampus/releases/latest)
