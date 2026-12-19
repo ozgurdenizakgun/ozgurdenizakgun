@@ -4,6 +4,14 @@ I build scientific, audio and mobile software: physics simulation with machine l
 
 ## Selected work
 
+### [Anode](https://github.com/ozgurdenizakgun/anode)
+
+A hybrid wavetable synthesizer with two morphing oscillators, a zero-delay-feedback filter, a live modulation matrix and 57 factory presets. Its analog character stage is built on Thermion: a 12AX7 triode solved in the time domain, followed by tape hysteresis.
+
+`C++17` `JUCE 8` `AU / VST3 / Standalone` · **[Download for macOS and Windows](https://github.com/ozgurdenizakgun/anode/releases/latest)** · [Listen to the demos](https://github.com/ozgurdenizakgun/anode#listen)
+
+[![Anode synthesizer interface](https://raw.githubusercontent.com/ozgurdenizakgun/anode/main/docs/screenshot.png)](https://github.com/ozgurdenizakgun/anode)
+
 ### [Neural Radiation Shielding](https://github.com/ozgurdenizakgun/neural-radiation-shielding)
 
 A 3D U-Net trained on Geant4 Monte Carlo simulations to predict radiation dose behind layered shields, with uncertainty estimates and an inverse design tool.
