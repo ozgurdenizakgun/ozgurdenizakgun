@@ -6,7 +6,7 @@
   <a href="https://github.com/ozgurdenizakgun/anode/releases/latest"><img src="https://img.shields.io/badge/Download_the_plug--in-1d2532?style=for-the-badge" alt="Download the Anode plug-in"></a>
 </p>
 
-I build audio software in C++ and simulation tools that pair physics with machine learning. Every project ships with its measurements, tests and known limits.
+I build audio software in C++ and simulation tools that pair physics with machine learning. Every project comes with its measurements, its tests and its known limits.
 
 ## Anode
 
@@ -18,7 +18,7 @@ I build audio software in C++ and simulation tools that pair physics with machin
 
 ### [Anode](https://github.com/ozgurdenizakgun/anode)
 
-A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback filter, a live modulation matrix and 57 presets. Its analog stage is Thermion, a 12AX7 triode solved in the time domain followed by tape hysteresis.
+A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback filter, a live modulation matrix and 57 presets. Its analog stage is Thermion, a 12AX7 triode solved in the time domain followed by tape hysteresis. For macOS (Apple Silicon and Intel), Windows and the browser.
 
 `C++17` `JUCE 8` `AU / VST3 / Standalone` `WebAssembly`
 
@@ -31,11 +31,11 @@ A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback 
 
 ### [Anode Studio](https://github.com/ozgurdenizakgun/anode-studio)
 
-A groovebox in the browser around three Anode engines in one WebAssembly module, with 98 procedural drum sounds, a piano roll, a 9-strip mixer, song mode and WAV export. All 57 presets render bit-identical to the single-synth engine.
+A groovebox in the browser around three Anode engines in one WebAssembly module, with 98 synthesised drum sounds, a piano roll, a mixer and a song mode. Record live, export WAV, stems or MIDI, and keep working offline. All 57 presets render bit-identical to the plug-in's engine.
 
 `TypeScript` `AudioWorklet` `WebAssembly` `C++17`
 
-**[Open the studio](https://ozgurdenizakgun.github.io/anode-studio/)** · [Source](https://github.com/ozgurdenizakgun/anode-studio)
+**[Open the studio](https://ozgurdenizakgun.github.io/anode-studio/)** · [Offline copy](https://github.com/ozgurdenizakgun/anode-studio/releases/latest) · [Source](https://github.com/ozgurdenizakgun/anode-studio)
 
 </td>
 </tr>
