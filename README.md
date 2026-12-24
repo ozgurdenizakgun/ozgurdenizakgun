@@ -8,7 +8,13 @@
 
 I build audio software in C++ and simulation tools that pair physics with machine learning. Every project comes with its measurements, its tests and its known limits.
 
+*Türkçe: C++ ile synth ve ses eklentileri, fizik ile makine öğrenmesini birleştiren simülasyon araçları yapıyorum. Anode ve Anode Studio tarayıcıda, kurulum gerektirmeden Türkçe olarak da açılır.*
+
 ## Anode
+
+[![Anode release](https://img.shields.io/github/v/release/ozgurdenizakgun/anode?label=Anode&color=f0844a)](https://github.com/ozgurdenizakgun/anode/releases/latest) [![Anode Studio release](https://img.shields.io/github/v/release/ozgurdenizakgun/anode-studio?label=Anode%20Studio&color=5bbcf5)](https://github.com/ozgurdenizakgun/anode-studio/releases/latest)
+
+**New:** 61 live instruments in both, from grand piano, violin and brass to bağlama, ud and ney, and 76 live drum and percussion sounds in the studio. All of them are modelled; there are no samples. Hear the [piano](https://github.com/ozgurdenizakgun/anode/blob/main/docs/demos/anode_grand_piano.wav), the [violin](https://github.com/ozgurdenizakgun/anode/blob/main/docs/demos/anode_solo_violin.wav) and the [bağlama](https://github.com/ozgurdenizakgun/anode/blob/main/docs/demos/anode_baglama.wav).
 
 <table>
 <tr>
@@ -18,7 +24,7 @@ I build audio software in C++ and simulation tools that pair physics with machin
 
 ### [Anode](https://github.com/ozgurdenizakgun/anode)
 
-A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback filter, a live modulation matrix and 57 presets. Its analog stage is Thermion, a 12AX7 triode solved in the time domain followed by tape hysteresis. For macOS (Apple Silicon and Intel), Windows and the browser.
+A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback filter, a live modulation matrix and 118 presets. Its analog stage is Thermion, a 12AX7 triode solved in the time domain followed by tape hysteresis. For macOS (Apple Silicon and Intel), Windows and the browser.
 
 `C++17` `JUCE 8` `AU / VST3 / Standalone` `WebAssembly`
 
@@ -27,11 +33,11 @@ A hybrid wavetable synthesizer: two morphing oscillators, a zero-delay-feedback 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://ozgurdenizakgun.github.io/anode-studio/"><img src="assets/anode-studio.jpg" alt="Anode Studio channel rack with synth and drum patterns"></a>
+<a href="https://ozgurdenizakgun.github.io/anode-studio/"><img src="assets/anode-studio.jpg" alt="Anode Studio channel rack with ud, bağlama, ney and Anatolian percussion"></a>
 
 ### [Anode Studio](https://github.com/ozgurdenizakgun/anode-studio)
 
-A groovebox in the browser around three Anode engines in one WebAssembly module, with 98 synthesised drum sounds, a piano roll, a mixer and a song mode. Record live, export WAV, stems or MIDI, and keep working offline. All 57 presets render bit-identical to the plug-in's engine.
+A groovebox in the browser around three Anode engines in one WebAssembly module, with 174 synthesised drum sounds in 7 kits, a piano roll, a mixer and a song mode. Record live, export WAV, stems or MIDI, and keep working offline. All 118 presets render bit-identical to the plug-in's engine.
 
 `TypeScript` `AudioWorklet` `WebAssembly` `C++17`
 
